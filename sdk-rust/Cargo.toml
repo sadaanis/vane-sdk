@@ -1,0 +1,16 @@
+[package]
+name = "vane-sdk-rust"
+description = "Permissive MIT/Apache-2.0 Rust guest SDK for Project Vane: deterministic SplitMix64/Xoshiro256** PRNG, 3D noise, and batched WIT command buffer builder."
+version = "0.1.0-alpha.1"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/sadaanis/vane-sdk"
+
+[lints.rust]
+missing_docs = "warn"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+must_use_candidate = "allow"
+module_name_repetitions = "allow"

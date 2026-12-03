@@ -1,0 +1,6 @@
+# Rust / MoonBit build artifacts
+target/
+_build/
+.mooncakes/
+**/*.wasm.map
+.DS_Store
