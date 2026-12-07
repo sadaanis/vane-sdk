@@ -1,0 +1,14 @@
+{
+  "vrm_version": "1.0",
+  "license": "MIT",
+  "humanoid_bones": ["hips", "spine", "chest", "neck", "head", "leftUpperArm", "rightUpperArm", "leftUpperLeg", "rightUpperLeg"],
+  "active_ragdoll": {
+    "ragdoll_impulse_threshold_ns": 45.0,
+    "recovery_delay_sec": 1.2,
+    "hybrid_motor_blend_rate": 1.5
+  },
+  "ik_chains": [
+    { "name": "left_foot", "mode": "two_bone", "upper_len_m": 0.42, "lower_len_m": 0.40 },
+    { "name": "right_foot", "mode": "two_bone", "upper_len_m": 0.42, "lower_len_m": 0.40 }
+  ]
+}

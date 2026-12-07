@@ -1,0 +1,9 @@
+{
+  "schema": "vane-foliage-scatter-v1",
+  "license": "CC0-1.0",
+  "stride_m": 4.0,
+  "min_normal_y": 0.72,
+  "impostor_start_dist_m": 90.0,
+  "wind_xz": [0.8, 0.6],
+  "wind_strength": 0.35
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "vane-terrain-splat8-v1",
+  "license": "CC0-1.0",
+  "layers": [
+    { "index": 0, "name": "MossLoam", "roughness": 0.88, "height_bias": 0.25 },
+    { "index": 1, "name": "GraniteCliff", "roughness": 0.72, "height_bias": 0.65 },
+    { "index": 2, "name": "RiverCobble", "roughness": 0.55, "height_bias": 0.45 },
+    { "index": 3, "name": "DrySand", "roughness": 0.92, "height_bias": 0.18 },
+    { "index": 4, "name": "AlpineSnow", "roughness": 0.68, "height_bias": 0.80 },
+    { "index": 5, "name": "BasaltRock", "roughness": 0.60, "height_bias": 0.70 },
+    { "index": 6, "name": "GravelRoad", "roughness": 0.78, "height_bias": 0.50 },
+    { "index": 7, "name": "ForestNeedle", "roughness": 0.86, "height_bias": 0.30 }
+  ]
+}

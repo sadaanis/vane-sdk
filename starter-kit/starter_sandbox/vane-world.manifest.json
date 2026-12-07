@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "world_id": "019a9f00-7b11-7000-8e42-535441525445",
+  "title": "Vane Starter Kit Sandbox",
+  "version": "0.3.0-alpha.3",
+  "engine_min_semver": "0.3.0-alpha.3",
+  "world_seed": 6004496025048666673,
+  "mirror_urls": [
+    "https://vane.sadaani.com/cas/"
+  ],
+  "modules": {
+    "client_wasm": {
+      "blake3": "43bb4abbf05469f395b72965afa1fbbe4e19fa8cdfae45812315e682b7376aaf",
+      "bytes": 8461,
+      "wit": "vane:game@0.1.0"
+    },
+    "server_wasm": {
+      "blake3": "43bb4abbf05469f395b72965afa1fbbe4e19fa8cdfae45812315e682b7376aaf",
+      "bytes": 8461,
+      "wit": "vane:game@0.1.0"
+    }
+  },
+  "physics": {
+    "tick_hz": 60,
+    "floating_origin_rebase_m": 2000.0,
+    "double_precision": true,
+    "max_rollback_bytes_per_entity": 256
+  },
+  "spatial_grid": {
+    "cell_size_m": 128.0,
+    "spawn_cell": [
+      0,
+      0,
+      0
+    ],
+    "hlod_root_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "cells": []
+  },
+  "budgets": {
+    "max_draw_calls": 2500,
+    "max_vram_mb": 2048,
+    "max_post_passes": 2,
+    "max_wasm_memory_mb": 128
+  },
+  "publisher_pubkey": "ed25519:a0278b49acbd165212bf3b402ac1e7f184d52db18c8cd39a9ab84dc7b015595c",
+  "signature": "ed25519:00f44cf209ab4d4354ae2d9e0bec079c6e48c0814b4a3baed31c5e2eb727e79bbbbe241bb35ac8aef84e58f13b6685629fc83998392361c025a1db7e209d9501"
+}

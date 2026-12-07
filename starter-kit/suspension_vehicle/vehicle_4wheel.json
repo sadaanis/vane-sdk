@@ -1,0 +1,17 @@
+{
+  "schema": "vane-oxijolt-vehicle-v1",
+  "license": "MIT",
+  "chassis_mass_kg": 1450.0,
+  "wheels": [
+    { "name": "FL", "offset_m": [-0.85, -0.35, 1.45], "radius_m": 0.36, "rest_length_m": 0.42, "spring_kn_m": 42.0, "damper_kns_m": 4.8 },
+    { "name": "FR", "offset_m": [0.85, -0.35, 1.45], "radius_m": 0.36, "rest_length_m": 0.42, "spring_kn_m": 42.0, "damper_kns_m": 4.8 },
+    { "name": "RL", "offset_m": [-0.85, -0.35, -1.40], "radius_m": 0.38, "rest_length_m": 0.44, "spring_kn_m": 46.0, "damper_kns_m": 5.2 },
+    { "name": "RR", "offset_m": [0.85, -0.35, -1.40], "radius_m": 0.38, "rest_length_m": 0.44, "spring_kn_m": 46.0, "damper_kns_m": 5.2 }
+  ],
+  "firewheel_rpm_audio": {
+    "idle_rpm": 850.0,
+    "redline_rpm": 7200.0,
+    "bus": "SFX",
+    "target_lufs": -16.0
+  }
+}
