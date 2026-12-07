@@ -1,0 +1,8 @@
+{
+  "name": "com.sadaani.vane.exporter",
+  "version": "0.4.0-alpha-rc.1",
+  "displayName": "Project Vane Unity Scene Exporter",
+  "description": "Exports Unity scenes to Vane VANTAGE vane-scene.json and triggers vane-studio import.",
+  "unity": "2022.3",
+  "license": "MIT"
+}
